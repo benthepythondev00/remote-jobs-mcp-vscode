@@ -1,0 +1,45 @@
+{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/call",
+  "params": {
+    "name": "normalize_records",
+    "arguments": {
+      "records": [
+        {
+          "id": "gh_401",
+          "company_name": "Northstar  Cloud",
+          "role": "Senior Platform Engineer",
+          "location": "Remote - Global",
+          "salary": "$165k - $195k",
+          "employment_type": "Full-Time",
+          "tags": "Kubernetes, Go, Terraform, go",
+          "source": "Greenhouse",
+          "url": "https://boards.example.com/northstar/gh_401"
+        },
+        {
+          "id": "rm_882",
+          "company": "Northstar Cloud",
+          "title": "Senior Platform Engineer",
+          "location_scope": "Worldwide",
+          "salary_min_usd": 160000,
+          "salary_max_usd": 200000,
+          "employment_type": "FTE",
+          "tags": ["platform", "kubernetes"],
+          "source": "Remotive"
+        },
+        {
+          "id": "lv_209",
+          "company": "Kestrel Analytics",
+          "title": "Analytics Engineer",
+          "location": "Remote (CET / Europe)",
+          "salary": "$75/hr",
+          "employment_type": "Contract",
+          "tags": ["dbt", "SQL"],
+          "source": "Lever",
+          "apply_url": "https://jobs.example.com/kestrel/lv_209"
+        }
+      ]
+    }
+  }
+}

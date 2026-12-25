@@ -1,0 +1,14 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "fetch_remote_jobs",
+    "arguments": {
+      "query": "engineer",
+      "region": "EU",
+      "min_salary_usd": 150000,
+      "limit": 10
+    }
+  }
+}

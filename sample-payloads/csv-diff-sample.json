@@ -1,0 +1,68 @@
+{
+  "jsonrpc": "2.0",
+  "id": 3,
+  "method": "tools/call",
+  "params": {
+    "name": "export_csv_diff",
+    "arguments": {
+      "previous_records": [
+        {
+          "job_id": "rj_101",
+          "company": "Northstar Cloud",
+          "title": "Senior Platform Engineer",
+          "location_scope": "Worldwide",
+          "salary_min_usd": 165000,
+          "salary_max_usd": 195000,
+          "apply_url": "https://boards.example.com/northstar/rj_101"
+        },
+        {
+          "job_id": "rj_102",
+          "company": "Kestrel Analytics",
+          "title": "Staff Data Engineer (Remote EU)",
+          "location_scope": "EU",
+          "salary_min_usd": 145000,
+          "salary_max_usd": 170000,
+          "apply_url": "https://jobs.example.com/kestrel/rj_102"
+        },
+        {
+          "job_id": "rj_103",
+          "company": "Verve Commerce",
+          "title": "Lead Recruiting Operations Analyst",
+          "location_scope": "US",
+          "salary_min_usd": 120000,
+          "salary_max_usd": 140000,
+          "apply_url": "https://jobs.example.com/verve/rj_103"
+        }
+      ],
+      "current_records": [
+        {
+          "job_id": "rj_101",
+          "company": "Northstar Cloud",
+          "title": "Senior Platform Engineer",
+          "location_scope": "Worldwide",
+          "salary_min_usd": 165000,
+          "salary_max_usd": 195000,
+          "apply_url": "https://boards.example.com/northstar/rj_101"
+        },
+        {
+          "job_id": "rj_102",
+          "company": "Kestrel Analytics",
+          "title": "Staff Data Engineer (Remote EU)",
+          "location_scope": "EU",
+          "salary_min_usd": 155000,
+          "salary_max_usd": 185000,
+          "apply_url": "https://jobs.example.com/kestrel/rj_102"
+        },
+        {
+          "job_id": "rj_104",
+          "company": "Loomworks AI",
+          "title": "Founding Full-Stack TypeScript Engineer",
+          "location_scope": "Worldwide",
+          "salary_min_usd": 150000,
+          "salary_max_usd": 180000,
+          "apply_url": "https://jobs.example.com/loomworks/rj_104"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "remote-jobs-mcp",
+  "displayName": "Remote Jobs Recruiting Ops MCP",
+  "description": "Zero-config MCP server for VS Code and GitHub Copilot: filter remote job feeds, normalize and deduplicate multi-board postings, and export snapshot CSV diffs locally.",
+  "version": "0.1.0",
+  "publisher": "getfeedrail",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "homepage": "https://getfeedrail.com/store/packs/remote-jobs-mcp-pack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benthepythondev00/remote-jobs-mcp-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benthepythondev00/remote-jobs-mcp-vscode/issues"
+  },
+  "qna": "https://github.com/benthepythondev00/remote-jobs-mcp-vscode/issues",
+  "engines": {
+    "vscode": "^1.99.0"
+  },
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "copilot",
+    "remote-jobs",
+    "recruiting",
+    "recruiting-ops",
+    "ats",
+    "csv-diff",
+    "deduplication",
+    "job-board"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:remoteJobsMcp.runSampleCheck",
+    "onCommand:remoteJobsMcp.openStarterPack"
+  ],
+  "contributes": {
+    "mcpServerDefinitionProviders": [
+      {
+        "id": "getfeedrail.remoteJobsMcp",
+        "label": "Remote Jobs Recruiting Ops MCP"
+      }
+    ],
+    "commands": [
+      {
+        "command": "remoteJobsMcp.runSampleCheck",
+        "title": "Remote Jobs MCP: Run Sample Job Feed Check"
+      },
+      {
+        "command": "remoteJobsMcp.openStarterPack",
+        "title": "Remote Jobs MCP: Open Full Starter Pack & Notion Blueprint"
+      }
+    ],
+    "configuration": {
+      "title": "Remote Jobs Recruiting Ops MCP",
+      "properties": {
+        "remoteJobsMcp.defaultMinSalaryUsd": {
+          "type": "integer",
+          "default": 0,
+          "minimum": 0,
+          "description": "Default minimum annual USD salary filter applied by fetch_remote_jobs when min_salary_usd is omitted."
+        },
+        "remoteJobsMcp.defaultRegion": {
+          "type": "string",
+          "default": "",
+          "description": "Default region or timezone filter (e.g. Worldwide, US, EU, EMEA) applied by fetch_remote_jobs when region is omitted."
+        },
+        "remoteJobsMcp.defaultLimit": {
+          "type": "integer",
+          "default": 25,
+          "minimum": 1,
+          "maximum": 500,
+          "description": "Default maximum number of matching jobs returned by fetch_remote_jobs."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node test/run-tests.js",
+    "self-test": "node server/mcp-server.js --self-test",
+    "package": "npx --yes @vscode/vsce package --no-dependencies"
+  }
+}
